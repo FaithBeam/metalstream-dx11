@@ -44,3 +44,7 @@ Run under the wrapper's Wine:
   engine source.
 - `third_party/nvngx`: NGX headers from MetalStream with the `NVSDK_NGX_Parameter` vtable reordered for
   MinGW (see `LICENSE.MetalStream`).
+
+## License
+
+MIT (see `LICENSE`). The third-party headers keep their own licenses, listed above.
